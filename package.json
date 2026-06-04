@@ -4,6 +4,14 @@
   "description": "Generate conventional commit messages from your staged changes using AI. Describe what you changed or use your git diff.",
   "version": "0.0.1",
   "publisher": "attah-kelechi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kaycee-attah/commit-gen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kaycee-attah/commit-gen/issues"
+  },
+  "homepage": "https://attah-dev.vercel.app",
   "engines": {
     "vscode": "^1.74.0"
   },
